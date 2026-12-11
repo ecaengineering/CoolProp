@@ -7,6 +7,7 @@
 #include <stdlib.h>   // For abs
 #include <algorithm>  // For max
 #include <numeric>
+  #include <iterator>   // For std::inserter
 #include <cmath>
 #include <array>
 #include "CoolProp/detail/PlatformDetermination.h"
